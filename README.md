@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi There 👋
+
+I'm a marketing leader focused on the practical application of technology, AI, and data to improve marketing performance and operational efficiency. I focus primarily on GTM and growth marketing, and have experience across a wide range of marketing functions.
+
+## Featured projects
+
+## Areas of expertise
+<kbd>Demand Generation</kbd>&nbsp;&nbsp;&nbsp;&nbsp;<kbd>SEO/GEO</kbd>&nbsp;&nbsp;&nbsp;&nbsp;<kbd>AI Workflows</kbd>&nbsp;&nbsp;&nbsp;&nbsp;<kbd>Marketing Analytics</kbd>&nbsp;&nbsp;&nbsp;&nbsp;<kbd>Product Marketing</kbd>&nbsp;&nbsp;&nbsp;&nbsp;<kbd>Content</kbd>
 
 <!--
 **laubrk/laubrk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
